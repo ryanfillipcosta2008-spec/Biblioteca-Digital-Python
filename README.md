@@ -1,6 +1,6 @@
 # biblioteca-digital-python
 
-Sistema simples de gerenciamento de documentos digitais desenvolvido em Python para a disciplina **Programação para Ciência de Dados**, atividade **Hora da Prática 2**.
+Sistema de gerenciamento de documentos digitais desenvolvido em Python para apoiar a organização de arquivos de uma biblioteca universitária.
 
 ## Descrição do problema
 
